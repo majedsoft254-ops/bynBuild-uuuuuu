@@ -5,4 +5,4 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "majed-hasabati-licenses"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "5383312a-c768-4ce8-8167-4997b2032385"
